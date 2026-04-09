@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend + Backend + DB</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    .container {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      max-width: 700px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    button {
+      margin-right: 10px;
+      margin-bottom: 10px;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #222;
+      color: white;
+    }
+
+    pre {
+      background: #eee;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Containers Basics</h1>
+    <p>Frontend separado do backend, com banco no Docker Compose.</p>
+
+    <button onclick="getMessage()">Buscar mensagem do backend</button>
+    <button onclick="checkHealth()">Verificar health</button>
+
+    <h2>Resposta:</h2>
+    <pre id="output">Nenhuma requisição feita ainda.</pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
